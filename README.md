@@ -41,6 +41,7 @@ The server exposes several routes:
 | `/search`           | POST   | Search for pages matching a query and return ranked results |
 | `/rag`              | POST   | Ask a question and (optionally) use an LLM to generate an answer |
 
+
 Refer to the docstring comments in `server.py` for details on the request payloads.
 
 ## Design overview
